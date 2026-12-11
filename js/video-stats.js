@@ -21,9 +21,9 @@ const VIDEO_STATS = {
   "https://www.instagram.com/lampioncki/reel/DKAlsfqIEON/": 353,
   "https://www.instagram.com/reel/C01uclqIhXu/": 13,
   "https://www.instagram.com/unizup/reel/C8XNCGFommx/": 94,
-  "https://www.instagram.com/unizup/reel/C7ylQAKCOzy/": 43,
+  "https://www.instagram.com/unizup/reel/C7ylQAKCOzy/": 42,
   "https://www.instagram.com/unizup/reel/C7yfMAIisU2/": 68,
   "https://www.instagram.com/unizup/reel/C5IYLSgIPQT/": 27,
   "https://www.instagram.com/unizup/reel/C40BAwho5Ae/": 27,
-  "_updated": "2026-12-10T22:15:27Z"
+  "_updated": "2026-12-11T23:08:16Z"
 };
