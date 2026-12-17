@@ -2,7 +2,8 @@ const VIDEO_STATS = {
   "https://www.instagram.com/majskeigre/reel/DYyzFr_oAKX/": 530,
   "https://www.instagram.com/majskeigre/reel/DYoocUsofsC/": 368,
   "https://www.instagram.com/majskeigre/reel/DYhVJckoqBM/": 1032,
-  "https://www.instagram.com/majskeigre/reel/DYchrS_u2PY/": 2598,
+  "https://www.instagram.com/majskeigre/reel/DYchrS_u2PY/": 2597,
+  "https://www.instagram.com/majskeigre/reel/DYMRdpVOij4/": 750,
   "https://www.instagram.com/majskeigre/reel/DYHSGYoOqjI/": 301,
   "https://www.instagram.com/majskeigre/reel/DKxRnMtI2Ml/": 281,
   "https://www.instagram.com/majskeigre/reel/DJzy7CtIXf6/": 297,
@@ -24,5 +25,5 @@ const VIDEO_STATS = {
   "https://www.instagram.com/unizup/reel/C7yfMAIisU2/": 68,
   "https://www.instagram.com/unizup/reel/C5IYLSgIPQT/": 27,
   "https://www.instagram.com/unizup/reel/C40BAwho5Ae/": 27,
-  "_updated": "2026-12-16T16:56:26Z"
+  "_updated": "2026-12-17T12:43:35Z"
 };
