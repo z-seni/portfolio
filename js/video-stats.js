@@ -1,5 +1,4 @@
 const VIDEO_STATS = {
-  "https://www.instagram.com/majskeigre/reel/DYyzFr_oAKX/": 530,
   "https://www.instagram.com/majskeigre/reel/DYoocUsofsC/": 368,
   "https://www.instagram.com/majskeigre/reel/DYhVJckoqBM/": 1032,
   "https://www.instagram.com/majskeigre/reel/DYchrS_u2PY/": 2595,
@@ -25,5 +24,5 @@ const VIDEO_STATS = {
   "https://www.instagram.com/unizup/reel/C7yfMAIisU2/": 68,
   "https://www.instagram.com/unizup/reel/C5IYLSgIPQT/": 27,
   "https://www.instagram.com/unizup/reel/C40BAwho5Ae/": 27,
-  "_updated": "2027-01-01T14:46:14Z"
+  "_updated": "2027-01-02T13:21:29Z"
 };
